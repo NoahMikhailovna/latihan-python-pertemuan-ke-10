@@ -1,0 +1,70 @@
+[
+  {
+    "nim": "20241320038",
+    "nama": "Fakhry Ahmad Fauzan",
+    "jurusan": "Sistem Informasi",
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 90.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 84.0
+      },
+      {
+        "mata_kuliah": "Statistika",
+        "nilai": 76.0
+      }
+    ],
+    "rata_rata_nilai": 83.33
+  },
+  {
+    "nim": "20241320039",
+    "nama": "Ani Rahmawati",
+    "jurusan": "Sistem Informasi",
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 92.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 88.0
+      }
+    ],
+    "rata_rata_nilai": 90.0
+  },
+  {
+    "nim": "20241320040",
+    "nama": "Budi Santoso",
+    "jurusan": "Sistem Informasi",
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 70.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 65.0
+      }
+    ],
+    "rata_rata_nilai": 67.5
+  },
+  {
+    "nim": "20241320041",
+    "nama": "Citra Lestari",
+    "jurusan": "Sistem Informasi",
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 95.0
+      },
+      {
+        "mata_kuliah": "Statistika",
+        "nilai": 89.0
+      }
+    ],
+    "rata_rata_nilai": 92.0
+  }
+]

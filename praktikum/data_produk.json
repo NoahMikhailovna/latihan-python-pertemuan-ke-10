@@ -1,0 +1,32 @@
+[
+  {
+    "Kode": "P001",
+    "Nama": "Kopi Arabika 200g",
+    "Harga": "85000",
+    "Stok": "40"
+  },
+  {
+    "Kode": "P002",
+    "Nama": "Teh Melati 100g",
+    "Harga": "35000",
+    "Stok": "75"
+  },
+  {
+    "Kode": "P003",
+    "Nama": "Gula Aren 1kg",
+    "Harga": "28000",
+    "Stok": "60"
+  },
+  {
+    "Kode": "P004",
+    "Nama": "Susu UHT 1L",
+    "Harga": "19500",
+    "Stok": "120"
+  },
+  {
+    "Kode": "P005",
+    "Nama": "Roti Tawar",
+    "Harga": "16000",
+    "Stok": "35"
+  }
+]
